@@ -28,6 +28,7 @@ Join our vibrant community to discuss ideas, share knowledge, and get support:
 Stay connected with the latest updates, releases, and news:
 
 - **Project Blog**: Read about the latest developments, feature highlights, and community stories.
+- **Product Roadmap**: Explore our [Product Roadmap](https://github.com/orgs/redbox-mint/projects/3/views/2) to see upcoming features and updates planned for RedBox Portal.
 - **Newsletter**: Subscribe to our newsletter for regular updates delivered to your inbox.
 
 Thank you for visiting the RedBox Portal project wiki! We hope you find this resource helpful and encourage you to contribute to our growing community.
