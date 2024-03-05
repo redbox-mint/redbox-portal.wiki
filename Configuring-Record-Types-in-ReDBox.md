@@ -36,7 +36,7 @@ module.exports.recordtype = {
 ### Steps for Customization:
 
 1. **Define New Record Types**: Add configurations for new types as necessary, following the structure outlined above.
-2. **Implement Hooks and Logic**: Based on your workflows, customize the `hooks` to perform actions during record lifecycle events.
+2. **[Implement Hooks and Logic](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Record-Type-Hooks)**: Based on your workflows, customize the `hooks` to perform actions during record lifecycle events.
 3. **Establish Relationships**: Use the `relatedTo` component to link related record types within your data ecosystem.
 4. **Customize Search Capabilities**: Tailor `searchFilters` to enhance the discoverability of records based on relevant criteria.
 
