@@ -70,7 +70,7 @@ Use `TabOrAccordionContainer` classes for sections requiring tabs:
 
 Each tab can host a distinct set of fields.
 
-## Integrating Publish-Subscribe Mechanisms
+## The Publish-Subscribe Mechanism
 
 This pattern enables dynamic form interactions, allowing parts of the form to communicate based on user actions or data entry:
 
