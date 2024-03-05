@@ -1,5 +1,3 @@
-# User Documentation: 
-
 This document provides guidance for configuring form configuration files within your application's configurable form framework. This framework is dynamic and customizable, designed to capture essential information for various record types. Understanding how to configure these files allows you to tailor forms to meet specific needs for different data collection scenarios.
 
 ## Overview of Configuration File Structure
