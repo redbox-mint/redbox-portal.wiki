@@ -4,3 +4,4 @@ Welcome to the RedBox Portal User Guide! This guide is designed to help you conf
 * [Configuring Record Types in ReDBox](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Record-Types-in-ReDBox)
 * [Configuring Record Workflows](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Record-Workflows)
 * [Configuring Record Forms](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Record-Forms)
+* [Theme Customization Guide](https://github.com/redbox-mint/redbox-portal/wiki/Theme-Customization-Guide)
