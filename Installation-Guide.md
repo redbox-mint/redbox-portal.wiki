@@ -1,5 +1,3 @@
-# RedBox Portal Installation Guide
-
 This guide provides step-by-step instructions on how to set up and run RedBox Portal using Docker. The setup described below is intended for evaluation purposes. If you plan to use RedBox Portal in a production environment, please see the **Considerations for Production Use** section at the end of this guide.
 
 ## Prerequisites
