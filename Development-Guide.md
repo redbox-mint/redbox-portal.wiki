@@ -1,0 +1,1 @@
+Welcome to our Development Guide! This hub is designed to assist developers in understanding, contributing to, and navigating our project effectively. Here, you'll find documentation, setup procedures and best practices. Explore the guide to ensure a successful collaboration and to make the most out of our development environment.
