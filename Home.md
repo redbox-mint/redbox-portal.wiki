@@ -6,7 +6,7 @@ Welcome to the official wiki for the RedBox Portal project! This collaborative s
 
 If you're new to RedBox Portal, here's where you can get started:
 
-- **Installation Guide**: Follow our step-by-step guide to get RedBox Portal up and running in your environment.
+- **[Installation Guide](https://github.com/redbox-mint/redbox-portal/wiki/Installation-Guide)**: Follow our step-by-step guide to get RedBox Portal up and running in your environment.
 - **User Guide**: Learn how to navigate the platform, manage your data, and utilize advanced features.
 - **Frequently Asked Questions (FAQs)**: Find answers to common questions about RedBox Portal.
 
