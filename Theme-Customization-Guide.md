@@ -1,5 +1,7 @@
 # Theme Customization Guide
 
+## Styling your site
+
 This guide provides an overview of the SCSS structure and variables for customizing the default theme. The SCSS files are designed to make it easy to update colors, fonts, and responsive behavior without altering the original theme files.
 
 ## Overview
