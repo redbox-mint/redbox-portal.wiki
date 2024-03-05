@@ -14,7 +14,7 @@ If you're new to RedBox Portal, here's where you can get started:
 
 We welcome contributions from the community! Whether you're interested in fixing bugs, adding new features, or improving documentation, there's a place for you in the RedBox Portal project. Here's how you can get involved:
 
-- **[Contribution Guidelines](https://github.com/redbox-mint/redbox-portal/wiki/Contribution-Guidelines)**: Read our guidelines to understand the best practices and requirements for contributing to the project.
+- **[Contribution Guidelines](https://github.com/redbox-mint/redbox-portal/blob/master/CONTRIBUTING.md)**: Read our guidelines to understand the best practices and requirements for contributing to the project.
 - **[Issue Tracker](https://github.com/redbox-mint/redbox-portal/issues)**: Check out open issues that need attention or submit new ones.
 
 ## Community and Support
