@@ -5,7 +5,10 @@
 - **Integration Tests**: Written for Mocha, assess the services' integration.
 - **Postman API Tests**: Conducted with Newman to evaluate API functionalities.
 
+Before running tests, the [packages need to be installed and typescript compiled](https://github.com/redbox-mint/redbox-portal/wiki/Compiling-and-running-the-development-environment).
+
 **Mocha Tests**:
+
 To run the mocha tests
 
 ```npm run test:mocha```
