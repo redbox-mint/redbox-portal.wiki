@@ -1,5 +1,3 @@
-# Configuring Named Queries
-
 This document details the configuration and usage of named queries within our application's reporting framework. Named queries allow for the creation of predefined, parameterizable queries that can be utilized both within the application and via a REST API to fetch data in a structured and efficient manner.
 
 ## Overview
