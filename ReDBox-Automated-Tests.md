@@ -19,6 +19,8 @@ Note: for the DOI tests to pass you will need to have Datacite Fabrica credentia
 - `datacite_password`: Your datacite password
 - `datacite_doiPrefix`: The DOI prefix
 
+If these aren't set, the DOI tests will be skipped.
+
 **Postman Tests**:
 
 To run the postman tests
