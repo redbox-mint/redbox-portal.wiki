@@ -41,7 +41,7 @@ module.exports.recordtype = {
 
 ### Best Practices for Effective Search Filters and Facets
 
-- **User-Centric Configuration**: Select facets and filters that are most relevant and useful for your users’ search needs. Avoid overloading the search page with too many options.
+- **User-Centric Configuration**: Select facets and filters that are most relevant and useful for your users' search needs. Avoid overloading the search page with too many options.
 
 - **Consistency Across Record Types**: If multiple record types share similar fields, consider standardizing the filters and facets across these types for a consistent user experience.
 

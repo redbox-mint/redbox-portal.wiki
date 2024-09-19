@@ -6,7 +6,7 @@ The `relatedTo` attribute defines how different record types are connected withi
 
 ## Configuring `relatedTo`
 
-The `relatedTo` configuration is defined within the `recordtype` settings for each specific record type. Here’s how to structure your configuration:
+The `relatedTo` configuration is defined within the `recordtype` settings for each specific record type. Here's how to structure your configuration:
 
 ```javascript
 module.exports.recordtype = {

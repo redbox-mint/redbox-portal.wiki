@@ -11,7 +11,7 @@ Commonly, `packageType` is used for ReDBox Workspace records to group the variou
 
 ## Configuring Your Record Types
 
-When configuring your record types in ReDBox, you will modify settings within the `config/recordtype.js` file. Here’s a basic structure to guide you:
+When configuring your record types in ReDBox, you will modify settings within the `config/recordtype.js` file. Here's a basic structure to guide you:
 
 ```javascript
 module.exports.recordtype = {
