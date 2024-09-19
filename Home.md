@@ -22,6 +22,7 @@ We welcome contributions from the community! Whether you're interested in fixing
 Join our vibrant community to discuss ideas, share knowledge, and get support:
 
 - **[Discussion Forum](https://redbox-community.slack.com)**: Participate in discussions and connect with other RedBox Portal users and developers via our Slack community.
+- **[ReDBox Portal API Documentation](https://redbox-mint.github.io/redbox-portal/additional-documentation/rest-api.html)**: Detailed information about the API endpoints and examples.
 
 ## Stay Updated
 
