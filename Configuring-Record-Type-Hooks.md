@@ -8,7 +8,6 @@ The implementation details come from the `RecordsService` behaviour. Hooks are d
 - `postSync` — synchronous post-save triggers (executed and awaited after saving; often used to call external services and/or modify storage responses). The hook may return either a modified record or a storage response depending on `options.returnType`.
 - `post` — asynchronous post-save triggers (fired after the save but not awaited; errors are logged and do not block the caller).
 
-Note: hook functions are stored as strings in configuration and evaluated at runtime (`eval`). Only trusted code should be used in hook definitions.
 
 ## Hook configuration shape
 
