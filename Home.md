@@ -10,6 +10,14 @@ If you're new to RedBox Portal, here's where you can get started:
 - **[User Guide](https://github.com/redbox-mint/redbox-portal/wiki/User-Guide)**: Learn how to navigate the platform, manage your data, and utilize advanced features.
 - **[Development Guide](https://github.com/redbox-mint/redbox-portal/wiki/Development-Guide)**: Get started with development on the platform.
 
+## Developer Reference
+
+- **[Architecture Overview](https://github.com/redbox-mint/redbox-portal/wiki/Architecture-Overview)**: High-level system structure and key components.
+- **[Coding Standards and Conventions](https://github.com/redbox-mint/redbox-portal/wiki/Coding-Standards-and-Conventions)**: Shared language and style expectations.
+- **[Configuration Guide](https://github.com/redbox-mint/redbox-portal/wiki/Configuration-Guide)**: Portal configuration and environment settings.
+- **[ReDBox Automated Tests](https://github.com/redbox-mint/redbox-portal/wiki/ReDBox-Automated-Tests)**: Test suites, commands, and CI notes.
+- **[REST API Documentation](https://github.com/redbox-mint/redbox-portal/wiki/REST-API-Documentation)**: Link to the REST API reference.
+
 ## Contributing
 
 We welcome contributions from the community! Whether you're interested in fixing bugs, adding new features, or improving documentation, there's a place for you in the RedBox Portal project. Here's how you can get involved:

@@ -8,4 +8,6 @@ The ReDBox Portal API facilitates comprehensive data and metadata management, su
 2. **User Creation**: Add a new local user, specifying the role required for API access.
 3. **Token Generation**: After the user is created. Generate a token for the user by clicking edit and then the Generate API Key button on the dialog that opens. This token serves as the bearer token for authenticating API requests.
 
-Ensure you reference the [ReDBox Portal API Documentation](https://redbox-mint.github.io/redbox-portal/additional-documentation/rest-api.html) for detailed information about the endpoints and examples.
+### REST API Reference
+
+For the full REST API reference, see the [REST API Documentation](https://github.com/redbox-mint/redbox-portal/wiki/REST-API-Documentation) page.

@@ -1,32 +1,75 @@
-### Running Tests
+# ReDBox Automated Tests
 
-**ReDBox** utilizes two main test types:
+This repository uses a mix of testing strategies including unit, integration, and API tests, largely orchestrated via Docker Compose.
 
-- **Integration Tests**: Written for Mocha, assess the services' integration.
-- **REST API Tests**: Automated tests to evaluate API functionalities.
+## Test Suites
 
-Before running tests, the [packages need to be installed and typescript compiled](https://github.com/redbox-mint/redbox-portal/wiki/Compiling-and-running-the-development-environment).
+| Command | Type | Description |
+|---|---|---|
+| `npm run test:mocha` | Backend Unit/Integration | Runs Mocha tests for the backend in a Docker container. |
+| `npm run test:bruno` | API / Integration | Runs the core Bruno API collection against the `rbportal` container. |
+| `npm run test:bruno:general` | API / Integration | Runs the general Bruno API collection against the `rbportal` container. |
+| `npm run test:bruno:oidc` | API / Auth | Specialized Bruno tests for OIDC flows. |
+| `npm run test:angular` | Frontend Unit | Runs Angular unit tests using `testDevAngular.sh`. |
+| `npm run test:sails-ng-common` | Package Unit | Runs tests for the `sails-ng-common` package. |
 
-**Mocha Tests**:
+## Running Tests
 
-To run the mocha tests
+Note on `:mount` variants: Commands with a `:mount` suffix (for example, `test:mocha:mount`) bind your local source into the container for fast development iterations. The non-mount commands are what CircleCI runs and use a locally built Docker image.
 
-```npm run test:mocha```
+### 1. Preparation: Compile All Packages
 
-Note: for the DOI tests to pass you will need to have Datacite Fabrica credentials and these need to be set to the following environment variables:
+Before running any tests, ensure all local packages and the TypeScript backend are compiled. This is critical as tests rely on the built artifacts of `redbox-core-types` and `sails-ng-common`.
 
-- `datacite_username`: Your datacite username
-- `datacite_password`: Your datacite password
-- `datacite_doiPrefix`: The DOI prefix
+```bash
+# Installs dependencies and compiles all local packages + backend typescript
+npm ci
+npm run compile:all
+```
 
-If these aren't set, the DOI tests will be skipped.
+### 2. Backend Unit/Integration Tests (`test:mocha`)
 
-**REST API Tests**:
+These tests run the Sails.js backend logic in a Docker container.
 
-To run the tests
+- **Command**: `npm run test:mocha`
+- **Details**:
+    - Spins up a `redboxportal` container defined in `support/integration-testing/docker-compose.mocha.yml`.
+    - Runs Mocha tests located in `test/unit` (and potentially others).
+    - **Fast Mode**: Use `npm run test:mocha:mount` to mount your local source into the container for dev and avoid image rebuilds.
+    - **CI Mode**: `npm run test:mocha` runs against the locally built image (the CircleCI path).
 
-```npm run test:bruno```
+### 3. API Integration Tests (`test:bruno`)
 
-Note: if you receive the error below, it's because you have previously run the application for development. To fix, simply delete the support/development/.dev directory and try again.
+These tests use **Bruno** to make actual HTTP requests against a running instance of the portal.
 
-```EACCES: permission denied, scandir '/opt/redbox-portal/support/development/.dev/mongo/data/db/diagnostic.data'```
+- **Commands**: `npm run test:bruno`, `npm run test:bruno:general`, `npm run test:bruno:oidc`
+- **Details**:
+    - Starts the full application stack (Portal + MongoDB + dependencies).
+    - `test:bruno` runs the core Bruno collection.
+    - `test:bruno:general` runs the general Bruno collection.
+    - `test:bruno:oidc` runs the OIDC authentication flows.
+    - Dev mount variants: `test:bruno:general:mount`, `test:bruno:oidc:mount`.
+    - Cleanup commands: `test:bruno:clean`, `test:bruno:general:clean`, `test:bruno:oidc:clean`.
+
+### 4. Frontend Unit Tests (`test:angular`)
+
+Runs standard Angular unit tests (Jasmine/Karma).
+
+- **Command**: `npm run test:angular`
+- **Details**:
+    - Executes `support/unit-testing/angular/testDevAngular.sh`.
+    - Uses ChromeHeadless for browser environment.
+    - Generates code coverage reports.
+
+### 5. Package-Specific Tests
+
+Some packages have their own independent test suites.
+
+- **Sails-NG-Common**:
+  ```bash
+  npm run test:sails-ng-common
+  ```
+  Runs Mocha tests specifically for the shared models package.
+
+## Continuous Integration
+Tests are automatically run in CircleCI on every push. See `.circleci/config.yml` for the full pipeline definition.
