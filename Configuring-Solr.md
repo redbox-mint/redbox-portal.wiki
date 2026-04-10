@@ -1,5 +1,3 @@
-# Configuring Solr
-
 ## Overview
 
 ReDBox supports configuring Solr for indexing and search. The Solr configuration allows you to customise:
