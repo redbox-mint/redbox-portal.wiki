@@ -8,7 +8,35 @@ If you're new to RedBox Portal, here's where you can get started:
 
 - **[Installation Guide](https://github.com/redbox-mint/redbox-portal/wiki/Installation-Guide)**: Follow our step-by-step guide to get RedBox Portal up and running in your environment.
 - **[User Guide](https://github.com/redbox-mint/redbox-portal/wiki/User-Guide)**: Learn how to navigate the platform, manage your data, and utilize advanced features.
+- **[User Management](https://github.com/redbox-mint/redbox-portal/wiki/User-Management)**: Admin guide for linked accounts, disabled users, and user audit history.
 - **[Development Guide](https://github.com/redbox-mint/redbox-portal/wiki/Development-Guide)**: Get started with development on the platform.
+
+## Developer Reference
+
+- **[Architecture Overview](https://github.com/redbox-mint/redbox-portal/wiki/Architecture-Overview)**: High-level system structure and key components.
+- **[Coding Standards and Conventions](https://github.com/redbox-mint/redbox-portal/wiki/Coding-Standards-and-Conventions)**: Shared language and style expectations.
+- **[Configuration Guide](https://github.com/redbox-mint/redbox-portal/wiki/Configuration-Guide)**: Portal configuration and environment settings.
+- **[Configuring Figshare Publishing](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Figshare-Publishing)**: Admin guide for the Figshare publishing AppConfig screen.
+- **[Migrating from the Legacy Mint Harvest Endpoint](https://github.com/redbox-mint/redbox-portal/wiki/Migrating-from-the-Legacy-Mint-Harvest-Endpoint)**: Migration guide for moving harvest integrations to the new records and harvest-runs endpoints.
+- **[Configuring Solr](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Solr)**: Solr connection, schema initialisation, and metadata-to-index mapping.
+- **[TUS and Uppy Companion Setup](https://github.com/redbox-mint/redbox-portal/wiki/TUS-and-Uppy-Companion-Setup)**: Configure resumable uploads and cloud-provider imports, including security behavior.
+- **[Uppy and TUS Architecture](https://github.com/redbox-mint/redbox-portal/wiki/Uppy-and-TUS-Architecture)**: End-to-end architecture and orchestration flows for local and provider-backed uploads.
+- **[Form Configuration Internals](https://github.com/redbox-mint/redbox-portal/wiki/Form-Configuration-Internals)**: Form config types, conventions, visitors, and validation details.
+- **[Configuring Form Expressions](https://github.com/redbox-mint/redbox-portal/wiki/Configuring-Form-Expressions)**: Event-driven expressions for dynamic form behavior using JSONata.
+- **[Form Configuration Recipes](https://github.com/redbox-mint/redbox-portal/wiki/Form-Configuration-Recipes)**: Reusable copy-and-adapt patterns for form config (e.g. populating fields from a related record).
+- **[Form Event Bus Architecture](https://github.com/redbox-mint/redbox-portal/wiki/Form-Event-Bus-Architecture)**: Technical documentation of the event bus system for developers.
+- **[ReDBox Automated Tests](https://github.com/redbox-mint/redbox-portal/wiki/ReDBox-Automated-Tests)**: Test suites, commands, and CI notes.
+- **[REST API Documentation](https://github.com/redbox-mint/redbox-portal/wiki/REST-API-Documentation)**: Link to the REST API reference.
+- **[User Management](https://github.com/redbox-mint/redbox-portal/wiki/User-Management)**: Feature-specific notes for the Manage Users UI, related models, and admin user-management endpoints.
+
+## Core Packages
+
+- **[Redbox Core Types](https://github.com/redbox-mint/redbox-portal/wiki/redbox-core)**: Core type definitions, **business logic services**, Waterline models, policies, config defaults, and bootstrap functions.
+- **[Redbox Loader](https://github.com/redbox-mint/redbox-portal/wiki/Redbox-Loader)**: Pre-lift shim generation system that bridges Sails.js to core types, including service shim generation.
+- **[Redbox Dev Tools](https://github.com/redbox-mint/redbox-portal/wiki/redbox-dev-tools)**: Shared tooling for creating and maintaining ReDBox hooks.
+- **[Services Architecture](https://github.com/redbox-mint/redbox-portal/wiki/Services-Architecture)**: Deep dive into the service layer architecture and how to extend or override services.
+- **[Figshare Service Technical Guide](https://github.com/redbox-mint/redbox-portal/wiki/Figshare-Service-Technical-Guide)**: Public service surface, orchestration flows, and Figshare-specific config and type reference.
+- **[Controllers Architecture](https://github.com/redbox-mint/redbox-portal/wiki/Controllers-Architecture)**: Controller locations, lifecycle (`init()`), shim generation, and hook overrides.
 
 ## Contributing
 

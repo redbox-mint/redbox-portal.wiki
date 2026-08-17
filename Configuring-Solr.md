@@ -1,3 +1,5 @@
+# Configuring Solr
+
 ## Overview
 
 ReDBox supports configuring Solr for indexing and search. The Solr configuration allows you to customise:
@@ -201,3 +203,9 @@ flatten: {
   ]
 }
 ```
+
+## See Also
+
+- [Configuration Guide](Configuration-Guide)
+- [Configuring the search page for a record type](Configuring-the-search-page-for-a-record-type)
+- [ReDBox Portal API](ReDBox-Portal-API)
